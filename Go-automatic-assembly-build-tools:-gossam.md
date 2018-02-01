@@ -1,0 +1,2 @@
+#  Go automatic assembly build tools: gossam
+Goassem reference design idea of the maven assembly build plug-ins .By execute ` goassem package ` command, the  Go source code  will compiled into different platforms executable file. At the same time,  documentation, configuration, external script files will be archived into one or more compressed package.
